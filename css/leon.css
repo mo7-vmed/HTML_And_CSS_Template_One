@@ -219,6 +219,7 @@ body {
   .services .services-content .srv {
     flex-direction: column;
     text-align: center;
+    align-items: center;
   }
 }
 .services .services-content .srv i {
